@@ -1,0 +1,13 @@
+﻿Сторонние компоненты
+====================
+
+System.Data.SQLite 1.0.119.0 (managed ADO.NET provider)
+  Copyright (c) SQLite Development Team
+  https://system.data.sqlite.org/
+  Условия лицензирования: https://www.sqlite.org/copyright.html
+
+SQLite 3.46.1 (via SQLite.Interop.dll x64)
+  SQLite is in the public domain.
+  https://www.sqlite.org/copyright.html
+
+Компонент распространяется вместе с приложением для локальной работы с базой данных.

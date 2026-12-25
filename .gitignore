@@ -1,0 +1,25 @@
+# Локальные файлы Visual Studio
+.vs/
+*.user
+*.suo
+*.pdb
+obj/
+bin/
+.idea
+
+# Результаты экспорта и тестов (создаются приложением)
+exports/*
+!exports/README.txt
+tests/exports/
+__pycache__/
+*.pyc
+
+# Резервные копии рабочих файлов
+*.bak
+*~
+
+# Артефакты SQLite и резервные копии базы (рабочая база хранится в репозитории)
+*-wal
+*-shm
+*-journal
+*_backup_*.db
